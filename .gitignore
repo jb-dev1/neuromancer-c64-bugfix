@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[co]
+
+# Nothing of the game belongs in this repository: no disk image, tape, cartridge, program file or snapshot,
+# however the ending is written.
+*.[gG]64
+*.[gG]71
+*.[dD]64
+*.[dD]71
+*.[dD]81
+*.[nN][iI][bB]
+*.[nN][bB]2
+*.[nN][bB][zZ]
+*.[pP]64
+*.[xX]64
+*.[tT]64
+*.[tT][aA][pP]
+*.[pP][rR][gG]
+*.[cC][rR][tT]
+*.[vV][sS][fF]
+*.[bB][iI][nN]
+*.[rR][oO][mM]
+
+# No archives, which could hold any of these.
+*.[zZ][iI][pP]
+*.7[zZ]
+*.[gG][zZ]
+*.[tT][aA][rR]
+*.[tT][gG][zZ]
+*.[rR][aA][rR]
+
+# No pictures or recordings either.
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[gG][iI][fF]
+*.[bB][mM][pP]
+*.[mM][pP]4
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+
+# A fixed copy while it is being written.
+*.part

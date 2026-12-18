@@ -1,0 +1,3 @@
+# Every text file has LF line ends in every checkout. A test compares nmfix/g64.py with its sha256, and that
+# holds only if the file is byte for byte the same everywhere.
+* text=auto eol=lf
